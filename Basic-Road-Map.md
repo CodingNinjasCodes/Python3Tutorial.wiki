@@ -49,4 +49,5 @@
 * Blocks
 * Sorting
 * Lambda Function
-
+* Map Function
+* List Comprehension
